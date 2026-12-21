@@ -1,7 +1,8 @@
 BEGIN:VCARD
 VERSION:3.0
 FN:Greg Vance
-ORG:Toyota of Tri Cities
+N:Vance;Greg;;;
+ORG:Toyota of Tri-Cities
 TITLE:Toyota Sales & Leasing Professional
 TEL;TYPE=CELL:+15095720004
 EMAIL:gregv@toytc.com
